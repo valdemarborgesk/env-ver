@@ -1,185 +1,190 @@
 {
-  "updatedAt": "2026-12-21T18:49:31Z",
+  "updatedAt": "2026-12-22T01:16:35Z",
   "environments": {
     "alpha": {
       "status": "online",
       "code": 200,
-      "checkedAt": "2026-12-21T18:49:31Z"
+      "checkedAt": "2026-12-22T01:16:35Z"
     },
     "beta": {
       "status": "online",
       "code": 200,
-      "checkedAt": "2026-12-21T18:49:31Z"
+      "checkedAt": "2026-12-22T01:16:35Z"
     },
     "cat": {
       "status": "online",
       "code": 200,
-      "checkedAt": "2026-12-21T18:49:31Z"
+      "checkedAt": "2026-12-22T01:16:35Z"
     },
     "cenovus": {
       "status": "online",
       "code": 200,
-      "checkedAt": "2026-12-21T18:49:31Z"
+      "checkedAt": "2026-12-22T01:16:35Z"
     },
     "cenovus-staging": {
       "status": "online",
       "code": 200,
-      "checkedAt": "2026-12-21T18:49:31Z"
+      "checkedAt": "2026-12-22T01:16:35Z"
     },
     "clr": {
       "status": "online",
       "code": 200,
-      "checkedAt": "2026-12-21T18:49:31Z"
+      "checkedAt": "2026-12-22T01:16:35Z"
     },
     "clr-staging": {
       "status": "online",
       "code": 200,
-      "checkedAt": "2026-12-21T18:49:31Z"
+      "checkedAt": "2026-12-22T01:16:35Z"
     },
     "diamondback": {
       "status": "online",
       "code": 200,
-      "checkedAt": "2026-12-21T18:49:31Z"
+      "checkedAt": "2026-12-22T01:16:35Z"
     },
     "diamondback-staging": {
       "status": "online",
       "code": 200,
-      "checkedAt": "2026-12-21T18:49:31Z"
+      "checkedAt": "2026-12-22T01:16:35Z"
     },
     "elisertech": {
       "status": "online",
       "code": 200,
-      "checkedAt": "2026-12-21T18:49:31Z"
+      "checkedAt": "2026-12-22T01:16:35Z"
     },
     "equinix": {
       "status": "online",
       "code": 200,
-      "checkedAt": "2026-12-21T18:49:31Z"
+      "checkedAt": "2026-12-22T01:16:35Z"
     },
     "ey": {
       "status": "online",
       "code": 200,
-      "checkedAt": "2026-12-21T18:49:31Z"
+      "checkedAt": "2026-12-22T01:16:35Z"
     },
     "hal-cementing": {
       "status": "online",
       "code": 200,
-      "checkedAt": "2026-12-21T18:49:31Z"
+      "checkedAt": "2026-12-22T01:16:35Z"
     },
     "hal-cementing-dev": {
       "status": "online",
       "code": 200,
-      "checkedAt": "2026-12-21T18:49:31Z"
+      "checkedAt": "2026-12-22T01:16:35Z"
     },
     "hal-sandbox": {
       "status": "online",
       "code": 200,
-      "checkedAt": "2026-12-21T18:49:31Z"
+      "checkedAt": "2026-12-22T01:16:35Z"
     },
     "hall-int-dev": {
       "status": "online",
       "code": 200,
-      "checkedAt": "2026-12-21T18:49:31Z"
+      "checkedAt": "2026-12-22T01:16:35Z"
     },
     "hall-int-prod": {
       "status": "online",
       "code": 200,
-      "checkedAt": "2026-12-21T18:49:31Z"
+      "checkedAt": "2026-12-22T01:16:35Z"
     },
     "halliburton-dev1": {
       "status": "online",
       "code": 200,
-      "checkedAt": "2026-12-21T18:49:31Z"
+      "checkedAt": "2026-12-22T01:16:35Z"
     },
     "halliburton-prod1": {
       "status": "online",
       "code": 200,
-      "checkedAt": "2026-12-21T18:49:31Z"
+      "checkedAt": "2026-12-22T01:16:35Z"
     },
     "husky-staging": {
       "status": "online",
       "code": 200,
-      "checkedAt": "2026-12-21T18:49:31Z"
+      "checkedAt": "2026-12-22T01:16:35Z"
     },
     "ironoak": {
       "status": "online",
       "code": 200,
-      "checkedAt": "2026-12-21T18:49:31Z"
+      "checkedAt": "2026-12-22T01:16:35Z"
     },
     "ironoak-staging": {
       "status": "online",
       "code": 200,
-      "checkedAt": "2026-12-21T18:49:31Z"
+      "checkedAt": "2026-12-22T01:16:35Z"
     },
     "propwr": {
       "status": "online",
       "code": 200,
-      "checkedAt": "2026-12-21T18:49:31Z"
+      "checkedAt": "2026-12-22T01:16:35Z"
     },
     "propwr-staging": {
       "status": "online",
       "code": 200,
-      "checkedAt": "2026-12-21T18:49:31Z"
+      "checkedAt": "2026-12-22T01:16:35Z"
     },
     "qa": {
       "status": "online",
       "code": 200,
-      "checkedAt": "2026-12-21T18:49:31Z"
+      "checkedAt": "2026-12-22T01:16:35Z"
     },
     "sales": {
       "status": "online",
       "code": 200,
-      "checkedAt": "2026-12-21T18:49:31Z"
+      "checkedAt": "2026-12-22T01:16:35Z"
     },
     "santos-cooper": {
       "status": "online",
       "code": 200,
-      "checkedAt": "2026-12-21T18:49:31Z"
+      "checkedAt": "2026-12-22T01:16:35Z"
     },
     "santos-csg": {
       "status": "online",
       "code": 200,
-      "checkedAt": "2026-12-21T18:49:31Z"
+      "checkedAt": "2026-12-22T01:16:35Z"
     },
     "santos-dev": {
       "status": "online",
       "code": 200,
-      "checkedAt": "2026-12-21T18:49:31Z"
+      "checkedAt": "2026-12-22T01:16:35Z"
     },
     "santos-dev2": {
       "status": "online",
       "code": 200,
-      "checkedAt": "2026-12-21T18:49:31Z"
+      "checkedAt": "2026-12-22T01:16:35Z"
     },
     "santos-staging": {
       "status": "online",
       "code": 200,
-      "checkedAt": "2026-12-21T18:49:31Z"
+      "checkedAt": "2026-12-22T01:16:35Z"
     },
     "silica-staging": {
       "status": "online",
       "code": 200,
-      "checkedAt": "2026-12-21T18:49:31Z"
+      "checkedAt": "2026-12-22T01:16:35Z"
     },
     "silicaresources": {
       "status": "online",
       "code": 200,
-      "checkedAt": "2026-12-21T18:49:31Z"
+      "checkedAt": "2026-12-22T01:16:35Z"
     },
     "slb": {
       "status": "online",
       "code": 200,
-      "checkedAt": "2026-12-21T18:49:31Z"
+      "checkedAt": "2026-12-22T01:16:35Z"
     },
     "solaris": {
       "status": "online",
       "code": 200,
-      "checkedAt": "2026-12-21T18:49:31Z"
+      "checkedAt": "2026-12-22T01:16:35Z"
+    },
+    "tracing": {
+      "status": "online",
+      "code": 200,
+      "checkedAt": "2026-12-22T01:16:35Z"
     },
     "validus": {
       "status": "online",
       "code": 200,
-      "checkedAt": "2026-12-21T18:49:31Z"
+      "checkedAt": "2026-12-22T01:16:35Z"
     }
   }
 }
